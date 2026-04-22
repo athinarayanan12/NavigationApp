@@ -1,0 +1,6 @@
+{
+  "name": "RoadLens: Famous Places Explorer",
+  "description": "An automotive-optimized companion that notifies you of famous nearby landmarks and historical sites while driving. Features high-contrast UI and voice alerts.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
